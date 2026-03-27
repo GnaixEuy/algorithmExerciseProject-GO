@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func isToeplitzMatrix(matrix [][]int) bool {
 	colNum := len(matrix[0])

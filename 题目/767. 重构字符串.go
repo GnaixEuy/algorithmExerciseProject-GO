@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func reorganizeString(s string) string {
 	chNum := make([]int, 26)

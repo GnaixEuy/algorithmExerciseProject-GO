@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func runningSum(nums []int) []int {
 	recursion1480(nums, 0)

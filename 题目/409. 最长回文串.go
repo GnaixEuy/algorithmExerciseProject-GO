@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func longestPalindrome(s string) int {
 	if len(s) == 1 {

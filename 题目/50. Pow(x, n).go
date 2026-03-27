@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func myPow(x float64, n int) float64 {
 	if n < 0 {

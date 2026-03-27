@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func pivotIndex(nums []int) int {
 	sumNum := 0

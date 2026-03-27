@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func distinctIntegers(n int) int {
 	if n == 1 {

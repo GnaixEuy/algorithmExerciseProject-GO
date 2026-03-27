@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func isSubsequence(s string, t string) bool {
 	if s == "" {

@@ -1,4 +1,4 @@
-package main
+package 题目
 
 func grayCode(n int) []int {
 	ans := make([]int, 1<<n)
